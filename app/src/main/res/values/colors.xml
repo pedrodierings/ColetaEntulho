@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0E5A36</color>
+    <color name="primary_dark">#0A4529</color>
+    <color name="primary_accent">#15803D</color>
+    <color name="primary_light">#DFF4E4</color>
+    <color name="primary_soft">#EBF6EE</color>
+    <color name="background">#F4F7F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F1F5F2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border">#DDE5DF</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="status_blue">#2563EB</color>
+    <color name="status_green">#0E5A36</color>
+    <color name="status_red">#DC2626</color>
+    <color name="calendar_disabled_bg">#EFEFEF</color>
+    <color name="calendar_disabled_text">#9CA3AF</color>
+</resources>

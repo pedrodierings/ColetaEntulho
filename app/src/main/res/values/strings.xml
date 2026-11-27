@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Coleta Entulho</string>
+    <string name="welcome_message">Bem-vindo ao Coleta Entulho!</string>
+    <string name="solicitar_coleta">Solicitar Coleta</string>
+</resources>

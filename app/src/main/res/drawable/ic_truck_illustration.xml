@@ -1,0 +1,228 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="110dp"
+    android:viewportWidth="260"
+    android:viewportHeight="140">
+
+    <!-- Linha de chão sutil -->
+    <path
+        android:fillColor="#D3DDD6"
+        android:pathData="M34,120 L226,120 C228,120 228,123 226,123 L34,123 C32,123 32,120 34,120 Z" />
+
+    <!-- Tubo de escapamento atrás da cabine -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.4"
+        android:pathData="M111,48 L116,48 L116,86 L111,86 Z" />
+
+    <!-- CARGA DE ENTULHO: galhos/troncos à esquerda, tábuas ao centro, blocos de concreto à direita -->
+    <!-- Galhos escuros à esquerda -->
+    <path
+        android:fillColor="#6B4F3B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M126,56 L118,38 L123,36 L133,54 Z" />
+    <path
+        android:fillColor="#7C5E46"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M132,56 L126,34 L132,33 L140,55 Z" />
+    <path
+        android:fillColor="#8C6B4F"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M138,56 L146,35 L152,37 L145,56 Z" />
+    <!-- Tábuas claras inclinadas ao centro -->
+    <path
+        android:fillColor="#E5C9A1"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M150,56 L168,32 L175,36 L158,56 Z" />
+    <path
+        android:fillColor="#D4B083"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M158,56 L178,34 L184,38 L166,56 Z" />
+    <!-- Toras redondas cortadas -->
+    <path
+        android:fillColor="#DFC39B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M153,48m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path
+        android:fillColor="#C9A679"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M162,51m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <!-- Blocos de concreto e tijolos à direita -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.4"
+        android:pathData="M174,40 L189,40 L189,56 L174,56 Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.4"
+        android:pathData="M186,44 L200,44 L200,56 L186,56 Z" />
+    <path
+        android:fillColor="#B49B82"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M196,47 L209,47 L209,56 L196,56 Z" />
+
+    <!-- CAÇAMBA DO CAMINHÃO (aba frontal sobre a cabine + corpo verde + tampa traseira inclinada) -->
+    <path
+        android:fillColor="#4B7B5E"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M101,40 L118,40 L122,54 L212,54 L220,84 L212,92 L118,92 L118,54 L112,45 L101,45 Z" />
+
+    <!-- Faixa superior escura da caçamba -->
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.4"
+        android:pathData="M120,54 L212,54 L213.5,60 L120,60 Z" />
+
+    <!-- 5 nervuras verticais laterais (como no protótipo) -->
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M132,60 L137,60 L137,86 L132,86 Z" />
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M150,60 L155,60 L155,86 L150,86 Z" />
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M168,60 L173,60 L173,86 L168,86 Z" />
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M186,60 L191,60 L191,86 L186,86 Z" />
+    <path
+        android:fillColor="#3A634B"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M204,60 L209,60 L209,86 L204,86 Z" />
+
+    <!-- Longarina inferior da caçamba -->
+    <path
+        android:fillColor="#2E513C"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.5"
+        android:pathData="M118,86 L215,86 L212,92 L118,92 Z" />
+
+    <!-- CABINE DO CAMINHÃO (virada para esquerda com capô dianteiro) -->
+    <path
+        android:fillColor="#4B7B5E"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M48,74 C48,70 51,68 56,67 L70,65 L76,47 C77,44 80,43 84,43 L106,43 C109,43 111,45 111,48 L111,94 L48,94 Z" />
+
+    <!-- Janela principal da cabine -->
+    <path
+        android:fillColor="#D7E6DF"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M78,50 L102,50 L102,67 L74,67 Z" />
+    <!-- Divisória do vidro lateral -->
+    <path
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M86,50 L86,67" />
+
+    <!-- Retrovisor lateral -->
+    <path
+        android:fillColor="#374151"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.2"
+        android:pathData="M69,54 L73,54 L73,63 L69,63 Z" />
+
+    <!-- Linha de porta e maçaneta -->
+    <path
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.2"
+        android:pathData="M74,69 L104,69 L104,88 L74,88 Z" />
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M95,73 L101,73 L101,75.5 L95,75.5 Z" />
+
+    <!-- Farol e grade frontal -->
+    <path
+        android:fillColor="#F3F4F6"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.3"
+        android:pathData="M48,80 L54,80 L54,87 L48,87 Z" />
+    <!-- Para-choque dianteiro prateado -->
+    <path
+        android:fillColor="#D1D5DB"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.5"
+        android:pathData="M43,92 L58,92 L58,99 L43,99 Z" />
+
+    <!-- Chassi inferior e tanque de ar -->
+    <path
+        android:fillColor="#374151"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.5"
+        android:pathData="M56,94 L204,94 L204,101 L56,101 Z" />
+    <!-- Tanque cilíndrico sob a caçamba -->
+    <path
+        android:fillColor="#9CA3AF"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.4"
+        android:pathData="M124,95 L154,95 C157,95 157,105 154,105 L124,105 C121,105 121,95 124,95 Z" />
+
+    <!-- Para-lamas arqueados sobre as rodas -->
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M62,102 A19,19 0 0,1 100,102 L95,102 A14,14 0 0,0 67,102 Z" />
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M167,102 A19,19 0 0,1 205,102 L200,102 A14,14 0 0,0 172,102 Z" />
+
+    <!-- Roda Dianteira detalhada -->
+    <path
+        android:fillColor="#262B31"
+        android:strokeColor="#111827"
+        android:strokeWidth="1.5"
+        android:pathData="M81,104m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path
+        android:fillColor="#D1D5DB"
+        android:strokeColor="#374151"
+        android:strokeWidth="1.4"
+        android:pathData="M81,104m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <path
+        android:fillColor="#6B7280"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.2"
+        android:pathData="M81,104m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+
+    <!-- Roda Traseira detalhada -->
+    <path
+        android:fillColor="#262B31"
+        android:strokeColor="#111827"
+        android:strokeWidth="1.5"
+        android:pathData="M186,104m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path
+        android:fillColor="#D1D5DB"
+        android:strokeColor="#374151"
+        android:strokeWidth="1.4"
+        android:pathData="M186,104m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0" />
+    <path
+        android:fillColor="#6B7280"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="1.2"
+        android:pathData="M186,104m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+</vector>
